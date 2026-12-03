@@ -1,0 +1,16 @@
+{
+  "name": "dmc-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Travel DMC B2B portal: agent registration + QC, agent login, hotel booking",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "db:setup": "npm run db:setup --prefix server",
+    "db:reset": "npm run db:reset --prefix server",
+    "dev": "concurrently -n api,web -c green,yellow \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "test": "npm test --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
